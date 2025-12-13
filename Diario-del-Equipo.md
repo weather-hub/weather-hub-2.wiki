@@ -1,18 +1,16 @@
-Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla se puede modificar o adaptar según las necesidades pero el diario del equipo debe seguir las recomendaciones que se exponen en este documento y en el enunciado del "Proyecto de curso" que se encuentra disponible en la [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/).
+# Weather-hub-2
 
-Es importante que no haga un diario con todas las decisiones que tome, solo incluya las que sean de interés para el desarrollo del proyecto en equipo
-
-# Nombre del proyecto, por ejemplo: salmorejo-hub
-(usar el nombra del proyecto siguiendo el patrón indicado)
-* grupo X (1, 2 o 3 según corresponda)
+* grupo 3
 * Curso escolar: 2025/2026
 * Asignatura: Evolución y gestión de la configuración
+
 ## Miembros del grupo (en orden alfabético según apellido): 
+* [Arrabal Hermoso, Pablo](https://github.com/pabloarrabalh)
 * [Bregu, Santia](https://github.com/santiabregu)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+* [García Hortal, Raquel](https://github.com/raqgarhor)
+* [Martín Carrillo, Ana](https://github.com/anamarva2)
+* [Pineda Pérez, Rafael](https://github.com/RafaelPinedaP)
+* [Rodríguez-Carretero Roldán, Francisco](https://github.com/flamyon)
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: TR
@@ -22,13 +20,20 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
 * Total de tiempo empleado en reuniones virtuales: TTRP
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-## ACTA 2024-01
-(_usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto_)
-* Asistentes: A, B, C
+
+## ACTA 2025-01
+
+* Asistentes: Raquel García Hortal, Santia Bregu, Francisco Rodríguez-Carretero Roldán, 
+  Ana Martín Carrillo, Pablo Arrabal Hermoso y Rafael Pineda Pérez.
 * Acuerdos tomados:
-  * Acuerdo 2024-01-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2024-01-NN: redacción del acuerdo
+  * Acuerdo 2025-01-01: Constitución formal del equipo weather-hub-2 y aprobación del acta fundacional.
+  * Acuerdo 2025-01-02: Aprobación de la política de ramas basada en el modelo EGCflow.
+  * Acuerdo 2025-01-03: Aprobación de la política de commits y adopción de una adaptación de Conventional Commits.
+  * Acuerdo 2025-01-04: Aprobación de la política de versionado semántico X.Y.Z.
+  * Acuerdo 2025-01-05: Definición del procedimiento de gestión de conflictos dentro del equipo.
+  * Acuerdo 2025-01-06: Aprobación del procedimiento de gestión de incidencias mediante issues en GitHub.
+  * Acuerdo 2025-01-07: Establecimiento de los criterios para el reparto de Work Items.
+  * Acuerdo 2025-01-08: Aprobación de la colaboración con el equipo weather-hub-1 y uso de Pull Request entre equipos.
 
 ## ACTA 2024-02
 * Asistentes: A, B, C
