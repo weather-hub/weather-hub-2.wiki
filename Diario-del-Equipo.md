@@ -5,10 +5,10 @@ Es importante que no haga un diario con todas las decisiones que tome, solo incl
 # Nombre del proyecto, por ejemplo: salmorejo-hub
 (usar el nombra del proyecto siguiendo el patrón indicado)
 * grupo X (1, 2 o 3 según corresponda)
-* Curso escolar: 2024/2025
+* Curso escolar: 2025/2026
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo (en orden alfabético según apellido): 
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+* [Bregu, Santia](https://github.com/santiabregu)
 * [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
 * [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
 * [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
