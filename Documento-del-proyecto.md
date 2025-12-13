@@ -1,13 +1,3 @@
-El documento del proyecto debe ser un documento que sintetice los aspectos del proyecto elegido para su desarrollo con respecto a los temas vistos en clases. 
-
-Debe tener claramente identificados los nombres y apellidos de cada componente, grupo al que pertenecen (1, 2, o 3 mañana o tarde), curso académico, nombre del proyecto (seguir la política de nombres). Use este [[modelo de portada]] para el documento del proyecto y alójelo en su repositorio o en otro sitio accesible y que tenga posibilidad de verse el último momento de edicación. Puede usar el repositorio del proyecto usando para ello el lenguaje de [markdown](https://guides.github.com/features/mastering-markdown/) que ofrece github. En todo caso, debe ser un documento elaborado en formato [wiki]. 
-
-Será un documento presentado de manera profesional guardando la forma en los estilos y contenidos y con el máximo nivel de rigor académico y profesional.
-
-Tenga en cuenta los siguientes aspectos: 
-
-* Siempre diferencie claramente las secciones y subsecciones y para ello use etiquetas de encabezado como las que se disponen en los lenguajes tipo _markdown_
-
 # Apartados del documento 
 
 El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:
@@ -15,13 +5,15 @@ El documento del proyecto tendrá (al menos) que sintetizar los siguientes apart
 ## Indicadores del proyecto
 
 (_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
-
-Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item| Dificultad
-------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |  ------------- | 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve | H (X)/M(Y)/L(Z) |
+Miembro del equipo | Horas | Commits | LoC | Test | Issues | Work Item | Dificultad
+------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | -------------
+[Arrabal Hermoso, Pablo](https://github.com/pabloarrabalh) | HH | XX | YY | ZZ | #74, #92 | Create Communities, Following Users and Communities | L,M
+[Rodríguez-Carretero Roldán, Francisco](https://github.com/Flamyon) | HH | XX | YY | ZZ | #103 | WI-Fakenodo | H
+[García Hortal, Raquel](https://github.com/raqgarhor) | HH | XX | YY | ZZ | #69, #91 | View user profile, Active Session Management| H, L
+[Pineda Pérez, Rafael](https://github.com/RafaelPinedaP) | HH | XX | YY | ZZ | #80,#92 | Community Notifications. Following User and Communities | M,M
+[Bregu, Santia](https://github.com/santiabregu) | HH | XX | YY | ZZ | #76, #88 | Verification email, Viewing Minor Edit History | L,H
+[Martín Carrillo, Ana](https://github.com/anamarva2) | HH | XX | YY | ZZ | #79 | Dataset Feedback | L
+**TOTAL** | tHH | tXX | tYY | tZZ | tII | Descripción breve | H (2)/M(2)/L(3)
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto
@@ -34,12 +26,21 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 ## Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+* [weather-hub-1](https://github.com/weather-hub/weather-hub-1): Intereses comunes y pasión por la metodología, especialmente la observación de nubes durante horas. Además, está integrado por compañeros de clase con los que hemos trabajado previamente y realizado varios proyectos, se consideró que un proyecto que requiere tanta coordinación como este sería ideal contar con ellos.
+
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. 
+Se parte del proyecto base "UVLHub" tal y como se describe en el programa de la asignatura. A partir de esa base hemos seleccionado y priorizado los Work Items (WI) recogidos en la tabla de indicadores y los hemos trabajado para obtener funcionalidades que se describen en las Issues de github [enlace]. Los WI elegidos incluyen varias tareas relacionadas con el envío de notificaciones, la gestión de comunidades, gestión de sesión, verificación por correo y mejoras en la visualización de perfiles.
+
+La decisión estratégica fue agrupar varios WI relacionados con notificaciones para aprovechar la misma infraestructura de envío de correo: de este modo implementamos un único servicio de notificación reutilizable que cubre alertas de actividad, confirmaciones de verificación y avisos de seguimiento. Esta decisión no solo trajo consigo cosas positivas, a su vez, generó incertidumbre en parte del equipo por si podría llegar a las LoC mínimas requeridas, lo que desembocó en la realización de 2 WIs por parte de algunos integrantes y la adición del módulo de Comunidades.
+
+El WI de "Communities" no estaba inicialmente previsto en el alcance original, pero al elegir varios WI “hijos” estrechamente vinculados a la interacción entre usuarios (seguir comunidades, notificaciones de comunidad, y notificaciones de usuario) fue necesario implementarlo para mantener un flujo de trabajo coherente y una experiencia de usuario natural. La inclusión de "Communities" permitió integrar correctamente las dependencias entre WIs y tener un producto más lógico.
+
+Durante el desarrollo hemos aprendido y aplicado de CI/CD de manera más práctica: partimos de los worflows existentes en el repositorio base y las adaptamos a nuestras necesidades. Además, creamos workflows adicionales orientados a automatizar tareas clave, como el versionado semántico y la generación automática del changelog, mejorando la trazabilidad y el mantenimiento del repositorio. De forma complementaria, se incorporaron pre-commit hooks con comprobaciones básicas de calidad (pruebas automáticas y análisis estático), lo que permitió detectar errores de manera temprana y reforzar la estabilidad del proceso de desarrollo.
+
+Durante el desarrollo se emplearon las distintas tecnologías vistas en la parte práctica de la asignatura, como Selenium y Locust, para validar las funcionalidades implementadas. La organización y el reparto de tareas se gestionaron mediante el Kanban de GitHub, utilizando un template personalizado adaptado al proyecto, lo que facilitó la coordinación del equipo y el seguimiento del progreso.
+
+En conjunto, el proyecto ha permitido aplicar de forma integrada los conceptos y herramientas trabajados a lo largo de la asignatura, tanto a nivel técnico como organizativo. Durante el desarrollo se enfrentaron dificultades de coordinación con el otro equipo, llegando incluso a considerarse la posibilidad de separar los grupos para avanzar de forma independiente. Sin embargo, gracias al esfuerzo conjunto y a la comunicación constante, esta situación se revirtió, logrando una integración satisfactoria de las funcionalidades desarrolladas.
 
 ## Descripción del sistema (1.500 palabras aproximadamente)
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
