@@ -366,7 +366,7 @@ pytest -s tests/test_interface.py  # Tests con navegador Firefox/GeckoDriver
 ```
 Simula interacciones reales del usuario con el navegador. Usa esperas explícitas para mayor fiabilidad.
 
-**Selenium IDE**: Extensión de navegador (Chrome/Firefox) para grabar pruebas visualmente. Los tests grabados se exportan a Python-pytest y se guardan como archivos `.side` en `app/modules/*/tests/selenium/`.
+**Selenium IDE**: Extensión de navegador (Chrome/Firefox) para grabar pruebas visualmente. Los tests grabados se exportan a Python-pytest y se guardan como archivos `.py` en `app/modules/*/tests/selenium/`.
 
 **Locust (Tests de Carga)**:
 ```bash
