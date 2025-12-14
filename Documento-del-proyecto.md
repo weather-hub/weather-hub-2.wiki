@@ -145,7 +145,7 @@ Esta estructura permite aislar la lógica de cada módulo, facilitando el trabaj
 
 **Integración**:Se conecta con **User** y **Dataset**. Los comentarios se vinculan al **Profile** del autor. Solo los propietarios de datasets pueden aprobar comentarios en sus publicaciones, evitando spam.
 
-### 7. Viewing Minor Edit History
+#### 7. Viewing Minor Edit History
 **Descripción funcional**: Sistema de control que registra y muestra el historial completo de ediciones menores en metadatos de datasets.
 
 **Componentes técnicos**:
@@ -156,7 +156,7 @@ Esta estructura permite aislar la lógica de cada módulo, facilitando el trabaj
 
 **Integración**: Se integra con **Dataset**, registrando cada modificación de metadatos para auditoría completa. Se vincula con **User** para identificar quién realizó cada cambio.
 
-### 8. Fakenodo
+#### 8. Fakenodo
 **Descripción funcional**: Simulador del servicio Zenodo que permite desarrollo y testing sin dependencias de servicios externos. Facilita la asignación de DOIs persistentes a datasets.
 
 **Componentes técnicos**:
@@ -221,10 +221,9 @@ El trabajo con el equipo weather-hub-1 se basó en un reparto equitativo de las 
 
 Para la integración del código desarrollado por ambos equipos, se utilizaron de Pull Requests, permitiendo una revisión adecuada y reparación de conflictos antes de la  fusión y logrando así una integración total entre los dos repositorios. El resultado final ha sido bastante satisfactorio.
 
-### Entorno de desarrollo (800 palabras aproximadamente)
-# Entorno de Desarrollo
+### Entorno de desarrollo
 
-## 1. Visión General
+#### Visión General
 
 El proyecto **Weather-Hub-2** se desarrolla utilizando **Python 3.12** como lenguaje base y **Flask 3.1.1** como framework web. El entorno de desarrollo está optimizado para **Ubuntu 22.04 LTS**.
 
@@ -232,21 +231,21 @@ El proceso de instalación y configuración del entorno sigue la documentación 
 - **Método A - Instalación manual**: https://docs.uvlhub.io/installation/manual_installation
 - **Método B - Instalación con Docker**: https://docs.uvlhub.io/installation/installation_with_docker
 
-## 2. Requisitos del Sistema
+#### Requisitos del Sistema
 
-### 2.1 Sistema Operativo y Software Base
+**Sistema Operativo y Software Base:**
 
 - **Ubuntu 22.04 LTS**: Sistema operativo del entorno de desarrollo
 - **Python 3.12 o superior**: Lenguaje principal del proyecto
 - **Git 2.40+**: Control de versiones
 - **MariaDB 10.11+**: Base de datos relacional (Método A)
-- **Docker 24.0+ y Docker Compose 2.20+**: Contenedorización (Método B)
+- **Docker 24.0+ y Docker Compose 2.20+**: Contenedores (Método B)
 
-## 3. Métodos de Instalación
+#### Métodos de Instalación
 
-### 3.1 Método A: Instalación Manual
+**Método A: Instalación Manual**
 
-Sigue el tutorial oficial completo: https://docs.uvlhub.io/installation/manual_installation
+Tutorial oficial completo: https://docs.uvlhub.io/installation/manual_installation
 
 **Resumen de pasos:**
 
@@ -282,9 +281,9 @@ flask db upgrade  # Aplicar migraciones
 flask run --host=0.0.0.0 --reload --debug  # Servidor en http://localhost:5000
 ```
 
-### 3.2 Método B: Instalación con Docker
+**Método B: Instalación con Docker**
 
-Sigue el tutorial oficial: https://docs.uvlhub.io/installation/installation_with_docker
+Tutorial oficial: https://docs.uvlhub.io/installation/installation_with_docker
 
 **Resumen de pasos:**
 
@@ -322,7 +321,7 @@ docker compose -f docker/docker-compose.dev.yml up -d --build
 docker compose -f docker/docker-compose.dev.yml logs -f
 ```
 
-## 4. Configuración de Pre-commit Hooks
+#### Configuración de Pre-commit Hooks
 
 Los pre-commit hooks garantizan calidad de código antes de cada commit. Se instalan mediante un script personalizado.
 
@@ -345,7 +344,7 @@ Esto configura automáticamente:
 - **flake8**: Linting y detección de errores
 - **Conventional Commits**: Valida formato de mensajes
 
-## 5. Herramientas de Testing
+#### Herramientas de Testing
 
 El proyecto utiliza múltiples herramientas de testing siguiendo las prácticas del **Tutorial Campo de entrenamiento**:
 
@@ -377,7 +376,7 @@ Simula múltiples usuarios concurrentes para evaluar rendimiento.
 
 **Rosemary Testing** (recomendado): CLI que facilita la ejecución de tests usando pytest internamente. Ver documentación completa en https://docs.uvlhub.io/rosemary/testing
 
-## 6. Gestión de Base de Datos
+#### Gestión de Base de Datos
 
 **Migraciones**:
 ```bash
@@ -385,7 +384,7 @@ flask db upgrade  # Aplicar migraciones
 flask db downgrade  # Revertir última migración
 ```
 
-## 7. Rosemary CLI
+#### Rosemary CLI
 
 Rosemary es la herramienta CLI personalizada del proyecto proporcionado por el profesorado. Para ver todos los comandos disponibles:
 
