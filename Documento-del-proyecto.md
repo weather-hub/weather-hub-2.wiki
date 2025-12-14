@@ -215,7 +215,7 @@ Se han empleado las herramientas vistas en la parte práctica de la asignatura. 
 #### Despliegue
 La infraestructura se basa en Docker, con varios Dockerfiles especializados y distintas configuraciones de Docker Compose para los entornos de desarrollo y producción. El despliegue de la aplicación se realiza en Render, mientras que la base de datos se gestiona mediante Filess.io.
 
-#### Coordinación con weather-hub-1
+### Coordinación con weather-hub-1
 
 El trabajo con el equipo weather-hub-1 se basó en un reparto equitativo de las work items mandatory, asignando una para cada grupo. Las comunicaciones entre ambos equipos se realizaron principalmente vía WhatsApp y en persona, aunque no sea lo ideal desde el punto de vista de trazabilidad y documentación. No obstante, se mantuvieron reuniones formales cuyo registro se encuentra detallado en el [Diario del Equipo](Diario-del-Equipo.md).
 
