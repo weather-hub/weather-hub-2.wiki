@@ -188,7 +188,265 @@ Asegúrate de:
 ---
 
 
-## Método B: Instalación con Docker
+# Método B: Instalación con Docker
+
+Docker permite ejecutar la aplicación en un entorno completamente aislado y consistente, similar al entorno de producción, sin necesidad de instalar dependencias directamente en el sistema.
+
+## Requisitos Previos
+
+- **Docker Engine** 20.10+ y **Docker Compose** 2.0+ instalados
+- **4 GB de RAM** mínimo (8 GB recomendado)
+- **10 GB de espacio en disco** libre
+
+## 1. Instalación de Docker
+
+Si Docker no está instalado en tu sistema Ubuntu 22.04+, ejecuta:
+
+```bash
+# Actualizar el sistema
+sudo apt update -y
+
+# Instalar dependencias
+sudo apt install -y ca-certificates curl gnupg lsb-release
+
+# Agregar la clave GPG oficial de Docker
+sudo mkdir -p /etc/apt/keyrings
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
+
+# Agregar el repositorio de Docker
+echo \
+  "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/ubuntu \
+  $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+
+# Instalar Docker Engine y Docker Compose
+sudo apt update -y
+sudo apt install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+
+# Agregar tu usuario al grupo docker (para no usar sudo)
+sudo usermod -aG docker $USER
+
+# Verificar instalación
+docker --version
+docker compose version
+```
+
+> **⚠️ Importante:** Cierra sesión y vuelve a iniciar sesión para que el cambio de grupo tenga efecto.
+
+## 2. Clonado del Repositorio
+
+```bash
+# Opción Estudiantes (Recomendada para prácticas)
+git clone git@github.com:[TU_USUARIO]/weather-hub-2.git
+cd weather-hub-2
+
+# Opción Oficial (Solo referencia)
+# git clone https://github.com/weather-hub/weather-hub-2
+# cd weather-hub-2
+```
+
+## 3. Configuración del Entorno
+
+### 3.1. Variables de Entorno
+
+Crea el archivo `.env` en la raíz del proyecto con la siguiente configuración:
+
+```bash
+# Si existe un archivo de ejemplo, cópialo
+cp .env.example .env  # Si existe
+
+# O crea el archivo .env manualmente con estas variables mínimas:
+```
+
+**Contenido mínimo del `.env`:**
+
+```env
+# Configuración de Flask
+FLASK_ENV=development
+FLASK_APP_NAME="WeatherHub (dev)"
+DOMAIN=localhost:5000
+
+# Configuración de Base de Datos
+MARIADB_HOSTNAME=db
+MARIADB_PORT=3306
+MARIADB_DATABASE=weatherhubdb
+MARIADB_TEST_DATABASE=weatherhubdb_test
+MARIADB_USER=weatherhub_user
+MARIADB_PASSWORD=weatherhub_pass
+MARIADB_ROOT_PASSWORD=weatherhub_root_password
+
+# Configuración de Correo (Mailtrap para desarrollo)
+MAIL_SERVER=sandbox.smtp.mailtrap.io
+MAIL_PORT=2525
+MAIL_USE_TLS=True
+MAIL_USE_SSL=False
+MAIL_USERNAME=tu_username_mailtrap
+MAIL_PASSWORD=tu_password_mailtrap
+MAIL_DEFAULT_SENDER=no-reply@uvlhub.io
+MAIL_SUPPRESS_SEND=False
+
+# Otros
+USE_FAKE_ZENODO=true
+WORKING_DIR=""
+```
+
+> **📝 Nota:** Las credenciales de Mailtrap son opcionales. Si no las tienes, puedes dejar esos campos vacíos o usar un servidor SMTP de prueba.
+
+## 4. Inicio con Docker
+
+### 4.1. Método Rápido (Script Automático)
+
+El proyecto incluye un script que automatiza todo el proceso:
+
+```bash
+# Dar permisos de ejecución
+chmod +x start-docker.sh
+
+# Ejecutar el script
+./start-docker.sh
+```
+
+El script automáticamente:
+- ✅ Verifica que Docker esté instalado
+- ✅ Crea el archivo `.env` si no existe
+- ✅ Construye y levanta los contenedores
+- ✅ Espera a que los servicios estén listos
+- ✅ Muestra información de acceso
+
+### 4.2. Método Manual
+
+```bash
+# Construir y levantar los contenedores en segundo plano
+docker compose -f docker/docker-compose.dev.yml up --build -d
+
+# Ver los logs en tiempo real
+docker compose -f docker/docker-compose.dev.yml logs -f
+
+# Verificar el estado de los contenedores
+docker compose -f docker/docker-compose.dev.yml ps
+```
+
+## 5. Acceso a la Aplicación
+
+Una vez que los contenedores estén corriendo:
+
+- **🌐 Aplicación web:** http://localhost (puerto 80 vía Nginx)
+- **🗄️ MariaDB:** `localhost:3307` (puerto externo, evita conflictos con MariaDB local)
+
+> **⏱️ Tiempo estimado:** 2-5 minutos la primera vez (descarga de imágenes y construcción).
+
+## 6. Comandos Útiles de Docker
+
+```bash
+# Ver logs de todos los servicios
+docker compose -f docker/docker-compose.dev.yml logs -f
+
+# Ver logs de un servicio específico
+docker compose -f docker/docker-compose.dev.yml logs -f web
+docker compose -f docker/docker-compose.dev.yml logs -f db
+
+# Ver estado de los contenedores
+docker compose -f docker/docker-compose.dev.yml ps
+
+# Detener los contenedores
+docker compose -f docker/docker-compose.dev.yml down
+
+# Detener y eliminar volúmenes (resetear base de datos)
+docker compose -f docker/docker-compose.dev.yml down -v
+
+# Reiniciar un servicio específico
+docker compose -f docker/docker-compose.dev.yml restart web
+
+# Acceder a la terminal del contenedor web
+docker compose -f docker/docker-compose.dev.yml exec web bash
+
+# Acceder a la consola de MariaDB
+docker compose -f docker/docker-compose.dev.yml exec db mariadb -u weatherhub_user -pweatherhub_pass weatherhubdb
+```
+
+## 7. Verificación de la Instalación
+
+1. **Verifica que los contenedores estén corriendo:**
+   ```bash
+   docker compose -f docker/docker-compose.dev.yml ps
+   ```
+   Todos deben mostrar `Up` en STATUS.
+
+2. **Accede a http://localhost** en tu navegador.
+
+3. **Verifica los logs** para confirmar que no hay errores:
+   ```bash
+   docker compose -f docker/docker-compose.dev.yml logs web --tail 50
+   ```
+
+## Solución de Problemas Comunes
+
+### Error: Puerto 3306 ya en uso
+
+Si tienes MariaDB corriendo localmente, Docker usa el puerto 3307 automáticamente. No es necesario cambiar nada.
+
+### Error: Puerto 80 ya en uso
+
+Detén el servicio que usa el puerto 80:
+```bash
+sudo systemctl stop apache2  # Si usas Apache
+sudo systemctl stop nginx    # Si tienes Nginx local
+```
+
+O modifica el puerto en `docker/docker-compose.dev.yml`:
+```yaml
+ports:
+  - "8080:80"  # Cambia 80 por 8080
+```
+
+### Error: "Cannot connect to Docker daemon"
+
+Tu usuario necesita estar en el grupo `docker`:
+```bash
+sudo usermod -aG docker $USER
+# Cierra sesión y vuelve a iniciar sesión
+```
+
+### Error: "Access denied for user"
+
+Si la base de datos no se inicializa correctamente, borra los volúmenes y reinicia:
+```bash
+docker compose -f docker/docker-compose.dev.yml down -v
+docker compose -f docker/docker-compose.dev.yml up --build -d
+```
+
+### Los contenedores se detienen inmediatamente
+
+Revisa los logs para identificar el error:
+```bash
+docker compose -f docker/docker-compose.dev.yml logs
+```
+
+### La aplicación no responde
+
+Espera unos minutos a que termine la inicialización (migraciones, seeds, etc.). Verifica los logs:
+```bash
+docker compose -f docker/docker-compose.dev.yml logs web -f
+```
+
+## Ventajas de Docker
+
+- ✅ **Entorno consistente** entre todos los desarrolladores
+- ✅ **No requiere instalar dependencias** en el sistema
+- ✅ **Incluye todos los servicios** (Flask, MariaDB, Nginx)
+- ✅ **Fácil de resetear** (eliminar y recrear contenedores)
+- ✅ **Similar al entorno de producción**
+
+## Desventajas
+
+- ⚠️ **Mayor consumo de recursos** (RAM, CPU)
+- ⚠️ **Más lento al iniciar** que el método nativo
+- ⚠️ **Requiere Docker instalado**
+- ⚠️ **Curva de aprendizaje inicial**
+
+---
+
+**Desarrollado por Weather-Hub-2** 🌍🌦️
+
 
 
 **Desarrollado por Weather-Hub-2** 🌍🌦️
