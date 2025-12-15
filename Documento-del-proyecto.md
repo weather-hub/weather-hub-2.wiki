@@ -11,7 +11,8 @@ Miembro del equipo | Horas | Commits | LoC | Test | Issues | Work Item | Dificul
 [Rodríguez-Carretero Roldán, Francisco](https://github.com/Flamyon) | HH | XX | YY | ZZ | #103 | WI-Fakenodo | H
 [García Hortal, Raquel](https://github.com/raqgarhor) | HH | XX | YY | ZZ | #69, #91 | View user profile, Active Session Management| L, H
 [Pineda Pérez, Rafael](https://github.com/RafaelPinedaP) | HH | XX | YY | ZZ | #80,#92 | Community Notifications, Following User and Communities | M,M
-[Bregu, Santia](https://github.com/santiabregu) | 75.3 | 14 | 2453 | 42 | #76, #88 | Verification email, Viewing Minor Edit History | L,H
+[Bregu, Santia](https://github.com/santiabregu) | 75.3 | 14 | 2453 | 42 | [#44](https://github.com/orgs/weather-hub/projects/7/views/6?pane=issue&itemId=145129759&issue=weather-hub%7Cweather-hub-2%7C44), [#14](https://github.com/orgs/weather-hub/projects/7/views/6?pane=issue&itemId=145129759&issue=weather-hub%7Cweather-hub-2%7C14), [#40](https://github.com/orgs/weather-hub/projects/7/views/6?pane=issue&itemId=145129759&issue=weather-hub%7Cweather-hub-2%7C40), [#28](https://github.com/orgs/weather-hub/projects/7/views/6?pane=issue&itemId=145129759&issue=weather-hub%7Cweather-hub-2%7C28), [#15](https://github.com/orgs/weather-hub/projects/7/views/6?pane=issue&itemId=145129759&issue=weather-hub%7Cweather-hub-2%7C15), [#35](https://github.com/orgs/weather-hub/projects/7/views/6?pane=issue&itemId=145129759&issue=weather-hub%7Cweather-hub-2%7C35), [#5](https://github.com/orgs/weather-hub/projects/7/views/6?pane=issue&itemId=145129759&issue=weather-hub%7Cweather-hub-2%7C5), [#1](https://github.com/orgs/weather-hub/projects/7/views/6?pane=issue&itemId=145129759&issue=weather-hub%7Cweather-hub-2%7C1)
+ | Verification email, Viewing Minor Edit History | L,H
 [Martín Carrillo, Ana](https://github.com/anamarva2) | HH | XX | YY | ZZ | #79 | Dataset Feedback | L
 **TOTAL** | tHH | tXX | tYY | tZZ | tII || H (2)/M(2)/L(4)
 
