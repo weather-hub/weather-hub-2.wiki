@@ -7,7 +7,7 @@ El documento del proyecto tendrá (al menos) que sintetizar los siguientes apart
 (_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
 Miembro del equipo | Horas | Commits | LoC | Test | Issues | Work Item | Dificultad
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | -------------
-[Arrabal Hermoso, Pablo](https://github.com/pabloarrabalh) | HH | XX | YY | ZZ | #74, #92 | Create Communities, Following Users and Communities | L,M
+[Arrabal Hermoso, Pablo](https://github.com/pabloarrabalh) | 47 | 16 | 1282 | 21| #32,#42,#33,#34,#4,#10 | Create Communities, Following Users and Communities | L,M
 [Rodríguez-Carretero Roldán, Francisco](https://github.com/Flamyon) | HH | XX | YY | ZZ | #103 | WI-Fakenodo | H
 [García Hortal, Raquel](https://github.com/raqgarhor) | HH | XX | YY | ZZ | #69, #91 | View user profile, Active Session Management| L, H
 [Pineda Pérez, Rafael](https://github.com/RafaelPinedaP) | 53 | 13 | 1797 | 12 | [#22](https://github.com/orgs/weather-hub/projects/7/views/1?pane=issue&itemId=144728901), [#19](https://github.com/orgs/weather-hub/projects/7/views/1?pane=issue&itemId=144726168), [#24](https://github.com/orgs/weather-hub/projects/7/views/1?pane=issue&itemId=144730150), [#21](https://github.com/orgs/weather-hub/projects/7/views/1?pane=issue&itemId=144727918), [#18](https://github.com/orgs/weather-hub/projects/7/views/1?pane=issue&itemId=144725405), [#4](https://github.com/orgs/weather-hub/projects/7/views/1?pane=issue&itemId=138084571), [#3](https://github.com/orgs/weather-hub/projects/7?pane=issue&itemId=138084544)  | Community Notifications, Following User and Communities | M,M
