@@ -11,7 +11,7 @@ Miembro del equipo | Horas | Commits | LoC | Test | Issues | Work Item | Dificul
 [Rodríguez-Carretero Roldán, Francisco](https://github.com/Flamyon) | HH | XX | YY | ZZ | #103 | WI-Fakenodo | H
 [García Hortal, Raquel](https://github.com/raqgarhor) | HH | XX | YY | ZZ | #69, #91 | View user profile, Active Session Management| L, H
 [Pineda Pérez, Rafael](https://github.com/RafaelPinedaP) | HH | XX | YY | ZZ | #80,#92 | Community Notifications, Following User and Communities | M,M
-[Bregu, Santia](https://github.com/santiabregu) | 75.3 | 14 | 2453 | ZZ | #76, #88 | Verification email, Viewing Minor Edit History | L,H
+[Bregu, Santia](https://github.com/santiabregu) | 75.3 | 14 | 2453 | 42 | #76, #88 | Verification email, Viewing Minor Edit History | L,H
 [Martín Carrillo, Ana](https://github.com/anamarva2) | HH | XX | YY | ZZ | #79 | Dataset Feedback | L
 **TOTAL** | tHH | tXX | tYY | tZZ | tII || H (2)/M(2)/L(4)
 
