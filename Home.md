@@ -25,7 +25,7 @@
 | Miembro | Implicación |
 | ------------- | ------------- |
 | [Arrabal Hermoso, Pablo](https://github.com/pabloarrabalh) | [1-10] |
-| [Bregu, Santia](https://github.com/santiabregu) | [10] |
+| [Bregu, Santia](https://github.com/santiabregu) | 10 |
 | [García Hortal, Raquel](https://github.com/raqgarhor) | [1-10] |
 | [Martín Carrillo, Ana](https://github.com/anamarva2) | [1-10] |
 | [Pineda Pérez, Rafael](https://github.com/RafaelPinedaP) | [1-10] |
