@@ -24,12 +24,12 @@
 
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [Arrabal Hermoso, Pablo](https://github.com/pabloarrabalh) | [1-10] |
+| [Arrabal Hermoso, Pablo](https://github.com/pabloarrabalh) | 10 |
 | [Bregu, Santia](https://github.com/santiabregu) | 10 |
-| [García Hortal, Raquel](https://github.com/raqgarhor) | [1-10] |
-| [Martín Carrillo, Ana](https://github.com/anamarva2) | [1-10] |
-| [Pineda Pérez, Rafael](https://github.com/RafaelPinedaP) | [1-10] |
-| [Rodríguez-Carretero Roldán, Francisco](https://github.com/flamyon) | [1-10] |
+| [García Hortal, Raquel](https://github.com/raqgarhor) | 10 |
+| [Martín Carrillo, Ana](https://github.com/anamarva2) | 10 |
+| [Pineda Pérez, Rafael](https://github.com/RafaelPinedaP) | 10 |
+| [Rodríguez-Carretero Roldán, Francisco](https://github.com/flamyon) | 10 |
 
 
 ## Enlaces de interés:
