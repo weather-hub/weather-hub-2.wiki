@@ -20,7 +20,7 @@
 * Curso escolar: 2024/2025
 * Asignatura: Evolución y gestión de la configuración
 
-## Miembros del equipo:
+## Miembros del equipo
 
 | Miembro | Implicación |
 | ------------- | ------------- |
@@ -32,7 +32,7 @@
 | [Rodríguez-Carretero Roldán, Francisco](https://github.com/flamyon) | 10 |
 
 
-## Enlaces de interés:
+## Enlaces de interés
 - **Repositorio de código:**  
   https://github.com/weather-hub/weather-hub-2
 
