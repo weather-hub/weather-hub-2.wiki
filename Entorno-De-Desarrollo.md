@@ -275,3 +275,5 @@ docker compose -f docker/docker-compose.dev.yml ps
 
 - **Aplicación web:** http://localhost  
 - **Base de datos MariaDB:** puerto externo `3307`
+
+**Desarrollado por Weather-Hub-2** 🌍🌦️
