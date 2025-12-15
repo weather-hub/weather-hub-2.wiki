@@ -7,7 +7,7 @@ Independientemente del método de virtualización elegido, el proyecto depende d
 | :----------- | :------------------ | :------------------------------------------------------------ |
 | **Python** | 3.12+               | Lenguaje de programación principal.                           |
 | **MariaDB** | 10.6+               | Base de datos relacional.                                     |
-| **Flask** | 3.x                 | Framework web (Backend).                                      |
+| **Flask** | 3.1.1                 | Framework web (Backend).                                      |
 | **Rosemary** | Custom CLI          | Herramienta propia de gestión del ciclo de vida del proyecto. |
 
 ---
