@@ -293,27 +293,6 @@ WORKING_DIR=""
 
 ## 4. Inicio con Docker
 
-### 4.1. Método Rápido (Script Automático)
-
-El proyecto incluye un script que automatiza todo el proceso:
-
-```bash
-# Dar permisos de ejecución
-chmod +x start-docker.sh
-
-# Ejecutar el script
-./start-docker.sh
-```
-
-El script automáticamente:
-- ✅ Verifica que Docker esté instalado
-- ✅ Crea el archivo `.env` si no existe
-- ✅ Construye y levanta los contenedores
-- ✅ Espera a que los servicios estén listos
-- ✅ Muestra información de acceso
-
-### 4.2. Método Manual
-
 ```bash
 # Construir y levantar los contenedores en segundo plano
 docker compose -f docker/docker-compose.dev.yml up --build -d
@@ -436,17 +415,6 @@ docker compose -f docker/docker-compose.dev.yml logs web -f
 - ✅ **Fácil de resetear** (eliminar y recrear contenedores)
 - ✅ **Similar al entorno de producción**
 
-## Desventajas
-
-- ⚠️ **Mayor consumo de recursos** (RAM, CPU)
-- ⚠️ **Más lento al iniciar** que el método nativo
-- ⚠️ **Requiere Docker instalado**
-- ⚠️ **Curva de aprendizaje inicial**
-
 ---
-
-**Desarrollado por Weather-Hub-2** 🌍🌦️
-
-
 
 **Desarrollado por Weather-Hub-2** 🌍🌦️
