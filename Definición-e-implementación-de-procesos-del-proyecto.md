@@ -1,5 +1,3 @@
-# Definición e implementación de procesos del proyecto
-
 En el proyecto **Weather-Hub-2** se han definido e implementado de forma explícita los procesos asociados a las distintas áreas clave del desarrollo, alineados con los principios de **Evolución y Gestión de la Configuración** y con el modelo **EGC flow** visto en la asignatura.
 
 ---
